@@ -1,0 +1,24 @@
+.food-card{border-radius:22px;transition:transform .18s ease,box-shadow .18s ease}
+.food-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px #39200e1a}
+.food-visual{display:block;width:100%;padding:0;border:0;background:transparent;overflow:hidden;cursor:pointer}
+.food-photo{display:block;width:100%;aspect-ratio:1.45;object-fit:cover}
+.detail-photo{max-height:260px;border-radius:16px}
+.food-fallback[hidden]{display:none}
+.food-fallback,.food-fallback .food-art{display:block;width:100%}
+.food-art{transition:transform .24s ease}
+.food-visual:hover .food-art,.food-visual:focus-visible .food-art{transform:scale(1.035)}
+.food-visual:focus-visible,.plain-name:focus-visible,.btn:focus-visible,.icon-btn:focus-visible,.chip:focus-visible,.tab:focus-visible{outline:3px solid #fdba74;outline-offset:3px}
+.plain-name{border:0;background:transparent;color:var(--ink);padding:0;text-align:left;font-size:inherit;font-weight:700;line-height:1.35;border-radius:9px;cursor:pointer}
+.plain-name:hover{color:var(--orange)}
+.food-body{padding:14px}
+.food-body h3{margin:5px 0 7px;min-height:40px}
+.food-body p{line-height:1.55;min-height:56px}
+.btn,.icon-btn,.chip,.tab{border-radius:14px}
+.icon-btn{min-width:44px;min-height:44px;font-size:21px}
+.chip{min-height:40px}
+.hero{box-shadow:0 12px 35px #c2410c0d}
+.panel{border-radius:22px}
+.search,.field input,.field select,.field textarea{border-radius:15px}
+.search:focus,.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid #fed7aa;border-color:#fb923c}
+.food-card .price-row{padding-top:4px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
